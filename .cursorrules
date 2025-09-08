@@ -1,0 +1,27 @@
+# MCP Configuration for Cursor
+# This file helps configure MCP (Model Context Protocol) for better AI assistance
+
+# Enable MCP features
+mcp_enabled: true
+
+# Project context
+project_type: "nextjs"
+framework: "react"
+language: "typescript"
+
+# MCP server configuration
+mcp_servers:
+  - name: "filesystem"
+    type: "local"
+    enabled: true
+  - name: "git"
+    type: "local" 
+    enabled: true
+  - name: "web_search"
+    type: "remote"
+    enabled: true
+
+# Development settings
+dev_mode: true
+hot_reload: true
+
